@@ -30,6 +30,10 @@ Both trained for 15 epochs on CPU. The multi-scale model is half the parameters 
 - The small-pothole IoU of 3.0 percent and 4.3 percent is the part that did not work: the fine-resolution branch helps, but neither model finds small potholes reliably.
 - Trained on 90 images. More data is the obvious next step.
 
+## Screenshot
+
+![The inspector: a split slider over the original and segmented image, with the severity grade for the uploaded photo.](docs/inspector.png)
+
 ## Source and licence
 
 This repository is the public overview of the project: description, live demo and licence. The source code, trained weights and training data are private.
